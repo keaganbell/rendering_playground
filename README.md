@@ -9,6 +9,24 @@ There is also a multi-threaded asset packer to pre-process the textures for deco
 If you just want to run the (unsigned) release, there are no additional dependencies to download. To build the code you need the MSVC compiler and Google's [glslc](https://github.com/google/shaderc) shader compiler.
 
 ## How to Build
+First you need to download the data and unzip it. The file structure should look like:
+rendering_playground/
+├── code/
+├── shaders/
+├── vendor/
+├── data/
+│   ├── NewSponza_Main_glTF_003.bin
+│   ├── NewSponza_Main_glTF_003.gltf
+│   └── textures/
+│       ├── arch_Albedo.png
+│       ├── brick_Normal.png
+│       ├── ceiling_MetallicRoughness.png
+│       └── ... (remaining 4K asset textures)
+├── .gitignore
+├── README.md
+├── build.bat
+└── screenshot.png
+
 Make sure you're in a VisualStudio developer environment by calling vcvarsall.bat or using the C/C++ terminal profile.
 
 1. To build the asset packer just run

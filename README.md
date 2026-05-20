@@ -1,7 +1,7 @@
 # Summary
 This is a multi-threaded graphical application using SDL to render the classic Sponza scene and explore rendering techniques. The rendering is designed using SDL_gpu to focus on the rendering code, minimize verbosity, and increase portability. The project is designed to be cross-platform, but only the Windows layer exists currently.
 
-This repo also provides the (Sponza)[https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html] scene with 4K textures provided by Intel under the Creative Commons Attribution license.
+This repo also provides the [Sponza](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html) scene with 4K textures provided by Intel under the Creative Commons Attribution license.
 
 There is also a multi-threaded asset packer to pre-process the textures for decompression and offline mipmap generation. Because of the pre-process textures, lower-end GPUs should still be able to run the program with the downsampled textures instead of 4K.
 

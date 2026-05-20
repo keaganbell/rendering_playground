@@ -10,6 +10,7 @@ If you just want to run the (unsigned) release, there are no additional dependen
 
 ## How to Build
 First you need to download the data and unzip it. The file structure should look like:
+```Text
 rendering_playground/
 ├── code/
 ├── shaders/
@@ -26,6 +27,7 @@ rendering_playground/
 ├── README.md
 ├── build.bat
 └── screenshot.png
+```
 
 Make sure you're in a VisualStudio developer environment by calling vcvarsall.bat or using the C/C++ terminal profile.
 
